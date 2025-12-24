@@ -1,0 +1,8 @@
+{
+  "mcp.servers": {
+    "devops": {
+      "url": "http://localhost:3000/sse",
+      "transport": "sse"
+    }
+  }
+}

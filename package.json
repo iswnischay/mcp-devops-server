@@ -1,0 +1,26 @@
+{
+  "name": "mcp-devops-server",
+  "version": "1.0.0",
+  "description": "MCP server for read-only DevOps operations with Kubernetes and Minikube",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:http": "node server-http.js"
+  },
+  "keywords": [
+    "mcp",
+    "kubernetes",
+    "minikube",
+    "devops"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "express": "^4.22.1"
+  }
+}
